@@ -9,4 +9,4 @@ Jika Anda tidak ingin mengunduh atau menjalankan seluruh project ini secara loka
 🔗 Statistik Survei & Metode Sampling di RPubs – Nida Khairunnissa  
 https://rpubs.com/nida_khairunnissa
 
-Di halaman tersebut, Anda dapat mempelajari konsep-konsep statistika survei seperti pendugaan parameter, alokasi Neyman, sampling sistematik, hingga cluster sampling yang disertai dengan contoh implementasi menggunakan bahasa R dan visualisasi pendukung secara interaktif tanpa perlu menjalankan sintaks dari awal.
+Di halaman tersebut, Anda dapat mempelajari konsep-konsep statistika survei seperti pendugaan parameter, alokasi Neyman, systematic sampling, hingga cluster sampling yang disertai dengan contoh implementasi menggunakan bahasa R dan visualisasi pendukung secara interaktif tanpa perlu menjalankan sintaks dari awal.
